@@ -109,6 +109,24 @@ proyecto_Cs_Datos_Precios_Minoristas/
 
 ## **Instrucciones de reproducción**
 
+### Descarga del repositorio
+
+Debido al tamaño de las bases de datos originales y procesadas,
+el repositorio utiliza Git LFS (Large File Storage).
+
+Para descargar el proyecto completo, se requiere tener
+instalados Git y Git LFS, y contar con acceso al repositorio.
+
+```bash
+git lfs install
+git clone https://github.com/gonzabad01/proyecto_Cs_Datos_Precios_Minoristas.git
+cd proyecto_Cs_Datos_Precios_Minoristas
+git lfs pull
+```
+
+Una vez descargado el repositorio, abrir el archivo `.Rproj`
+en RStudio y seguir las instrucciones de ejecución.
+
 ### Paquetes necesarios
 
 Para ejecutar el proyecto se requiere tener instalado R y los siguientes paquetes:
