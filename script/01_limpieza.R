@@ -41,11 +41,6 @@ length(rutas_comercio)
 length(rutas_sucursales)
 head(rutas_productos)
 
-dim(productos)
-
-dim(comercio)
-
-dim(sucursales)
 
 # ------------------------------------------------------------
 # LEER Y UNIR LOS 16 ARCHIVOS
@@ -158,9 +153,6 @@ sepa_completo <- productos |>
     comercio,
     by = c("id_comercio", "id_bandera")
   )
-sepa_completo <- productos |>
-  left_join(sucursales, by = c("id_comercio", "id_bandera", "id_sucursal")) |>
-  left_join(comercio, by = c("id_comercio", "id_bandera"))
 
 # Control de dimensiones
 
