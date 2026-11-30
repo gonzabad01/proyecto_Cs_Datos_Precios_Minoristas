@@ -1,0 +1,701 @@
+numero,categoria,comercio_bandera_nombre,producto,precio_mediano_cadena,precio_referencia,indice_producto
+31,Alimentos y bebidas,COTO CICSA,Alimento en polvo a base de cacao Nesquik 800 g,12705,13259,95.82170601101139
+16,Alimentos y bebidas,COTO CICSA,Te La Virginia 25 saquitos,996,1029.5,96.7459932005828
+1,Alimentos y bebidas,COTO CICSA,Yerba Amanda tradicional 500 g,2496,2575,96.93203883495146
+30,Alimentos y bebidas,COTO CICSA,Agua saborizada Levite pomelo 500 ml,2000,2049.5,97.58477677482313
+29,Alimentos y bebidas,COTO CICSA,Agua mineral Villavicencio sin gas 2 L,3050,3120,97.75641025641025
+14,Alimentos y bebidas,COTO CICSA,Cafe instantaneo Dolca Original 170 g,12900,13145,98.13617344998097
+13,Alimentos y bebidas,COTO CICSA,Sal fina Celusal 500 g,1787,1819,98.2407916437603
+50,Cuidado personal,COTO CICSA,Algodon comun Estrella 75 g,1423.99,1436.495,99.12947834834094
+42,Limpieza,COTO CICSA,Aromatizante Poett lavanda 360 ml,4153.99,4172.5,99.55638106650689
+34,Alimentos y bebidas,COTO CICSA,Pate Swift 85 g,1289,1294.5,99.5751255310931
+24,Alimentos y bebidas,COTO CICSA,Levadura fresca Calsa 50 g,625,627,99.68102073365232
+20,Alimentos y bebidas,COTO CICSA,Dulce de leche La Serenisima 400 g,4015,4019,99.90047275441653
+39,Limpieza,COTO CICSA,Limpiador Ayudin lavanda 900 ml,2997.99,2999.5,99.9496582763794
+41,Limpieza,COTO CICSA,Papel higienico Higienol Max Aloe 4 x 40 m,7679.99,7679.995,99.99993489579094
+2,Alimentos y bebidas,COTO CICSA,Leche La Serenisima entera 3% 1 L,2915,2915,100
+19,Alimentos y bebidas,COTO CICSA,Manteca La Serenisima 200 g,5010,5010,100
+4,Alimentos y bebidas,COTO CICSA,"Aceite Cañuelas girasol 1,5 L",6530,6529.5,100.0076575541772
+49,Cuidado personal,COTO CICSA,Toalla higienica Siempre Libre con alas x16,3882.99,3882.495,100.01274953348297
+26,Alimentos y bebidas,COTO CICSA,Pure de papas Knorr 125 g,3100,3099.5,100.01613163413454
+17,Alimentos y bebidas,COTO CICSA,Sopa crema de zapallo Knorr 70 g,2745,2744.5,100.01821825469119
+12,Alimentos y bebidas,COTO CICSA,Avena tradicional Morixe 400 g,2200,2199.5,100.02273243919073
+32,Alimentos y bebidas,COTO CICSA,Caldo Knorr verdura x12,2991,2990,100.03344481605352
+3,Alimentos y bebidas,COTO CICSA,Fideos Lucchetti tallarin 500 g,1750,1749,100.05717552887363
+33,Alimentos y bebidas,COTO CICSA,Tomate perita Arcor 400 g,1582,1580.5,100.0949066751028
+44,Cuidado personal,COTO CICSA,Acondicionador Plusbelle 970 cm3,6289.99,6284,100.09532145130491
+8,Alimentos y bebidas,COTO CICSA,Mayonesa Natura 500 g,3042,3039,100.09871668311945
+38,Limpieza,COTO CICSA,Jabon liquido para ropa Ala 800 cm3,4032.99,4029,100.09903201787043
+43,Cuidado personal,COTO CICSA,Shampoo Sedal Ceramidas Hidratante 340 cm3,5869.99,5862,100.13630160354828
+40,Limpieza,COTO CICSA,Desinfectante aerosol Lysoform Original 360 cm3,5084.99,5067.495,100.34523961049788
+28,Alimentos y bebidas,COTO CICSA,Jugo Cepita naranja 1 L,3350,3337.5,100.374531835206
+7,Alimentos y bebidas,COTO CICSA,"Coca-Cola 2,25 L",5900,5869.5,100.51963540335633
+47,Cuidado personal,COTO CICSA,Desodorante Axe Marine aerosol 150 ml,4929.99,4904.495,100.51982925866984
+6,Alimentos y bebidas,COTO CICSA,Arroz Ala largo fino 1 kg,1950,1936.25,100.71013557133635
+48,Cuidado personal,COTO CICSA,Cepillo dental Colgate Super Flex x2,3925.99,3884.5,101.06809113141975
+27,Alimentos y bebidas,COTO CICSA,Polenta Presto Pronta 490 g,1769,1750,101.08571428571429
+45,Cuidado personal,COTO CICSA,Dentifrico Colgate Triple Accion 90 g,4155.99,4064.5,102.2509533767991
+18,Alimentos y bebidas,COTO CICSA,Mermelada BC ciruela 390 g,4163,4064,102.43602362204724
+21,Alimentos y bebidas,COTO CICSA,Crema de leche Las Tres Niñas 200 cm3,2960,2872,103.06406685236769
+23,Alimentos y bebidas,COTO CICSA,Tapa pascualina criolla La Salteña x2 400 g,2890,2799.5,103.2327201285944
+46,Cuidado personal,COTO CICSA,Jabon de tocador Dove Original 90 g,2738.99,2629,104.18372004564473
+22,Alimentos y bebidas,COTO CICSA,Yogur Ser vainilla 190 g,2985,2865,104.18848167539268
+35,Alimentos y bebidas,COTO CICSA,Leche chocolatada Cindor 1 L,8210,7875,104.25396825396824
+11,Alimentos y bebidas,COTO CICSA,Atun al natural La Campagnola 170 g,6279,5994.5,104.7460171824172
+25,Alimentos y bebidas,COTO CICSA,Hamburguesas Paty clasicas x4 320 g,9609,9168,104.81020942408377
+5,Alimentos y bebidas,COTO CICSA,Harina Favorita 000 1 kg,1300,1237,105.09296685529507
+9,Alimentos y bebidas,COTO CICSA,Salchichas Paladini 225 g,3715,3429,108.34062408865559
+15,Alimentos y bebidas,COTO CICSA,Galletitas Chocolinas 250 g,2919.99,2659,109.8153441143287
+37,Limpieza,COTO CICSA,Detergente Magistral 500 ml,5049.99,4559,110.76968633472252
+10,Alimentos y bebidas,COTO CICSA,Pure de tomate La Campagnola 530 g,1405,1252.5,112.17564870259483
+36,Limpieza,COTO CICSA,Lavandina Ayudin 1 L,1453.99,1284.5,113.1950175165434
+6,Alimentos y bebidas,Changomas,Arroz Ala largo fino 1 kg,1479,1936.25,76.38476436410588
+42,Limpieza,Changomas,Aromatizante Poett lavanda 360 ml,3989,4172.5,95.60215698022768
+25,Alimentos y bebidas,Changomas,Hamburguesas Paty clasicas x4 320 g,8779,9168,95.75698080279233
+17,Alimentos y bebidas,Changomas,Sopa crema de zapallo Knorr 70 g,2629,2744.5,95.79158316633266
+43,Cuidado personal,Changomas,Shampoo Sedal Ceramidas Hidratante 340 cm3,5619,5862,95.8546571136131
+44,Cuidado personal,Changomas,Acondicionador Plusbelle 970 cm3,6029,6284,95.94207511139402
+32,Alimentos y bebidas,Changomas,Caldo Knorr verdura x12,2869,2990,95.95317725752508
+39,Limpieza,Changomas,Limpiador Ayudin lavanda 900 ml,2879,2999.5,95.98266377729622
+3,Alimentos y bebidas,Changomas,Fideos Lucchetti tallarin 500 g,1679,1749,95.99771297884504
+49,Cuidado personal,Changomas,Toalla higienica Siempre Libre con alas x16,3729,3882.495,96.04648557177794
+23,Alimentos y bebidas,Changomas,Tapa pascualina criolla La Salteña x2 400 g,2689,2799.5,96.05286658331845
+26,Alimentos y bebidas,Changomas,Pure de papas Knorr 125 g,2979,3099.5,96.11227617357639
+41,Limpieza,Changomas,Papel higienico Higienol Max Aloe 4 x 40 m,7389,7679.995,96.21100013736988
+38,Limpieza,Changomas,Jabon liquido para ropa Ala 800 cm3,3879,4029,96.27699180938198
+7,Alimentos y bebidas,Changomas,"Coca-Cola 2,25 L",5659,5869.5,96.41366385552432
+47,Cuidado personal,Changomas,Desodorante Axe Marine aerosol 150 ml,4729,4904.495,96.42175188271167
+28,Alimentos y bebidas,Changomas,Jugo Cepita naranja 1 L,3219,3337.5,96.4494382022472
+40,Limpieza,Changomas,Desinfectante aerosol Lysoform Original 360 cm3,4889,5067.495,96.47764822658928
+33,Alimentos y bebidas,Changomas,Tomate perita Arcor 400 g,1529,1580.5,96.74153748813666
+48,Cuidado personal,Changomas,Cepillo dental Colgate Super Flex x2,3759,3884.5,96.76921096666237
+27,Alimentos y bebidas,Changomas,Polenta Presto Pronta 490 g,1699,1750,97.08571428571429
+30,Alimentos y bebidas,Changomas,Agua saborizada Levite pomelo 500 ml,1999,2049.5,97.53598438643571
+45,Cuidado personal,Changomas,Dentifrico Colgate Triple Accion 90 g,3979,4064.5,97.89642022388978
+16,Alimentos y bebidas,Changomas,Te La Virginia 25 saquitos,1009,1029.5,98.00874210781933
+18,Alimentos y bebidas,Changomas,Mermelada BC ciruela 390 g,3999,4064,98.4005905511811
+24,Alimentos y bebidas,Changomas,Levadura fresca Calsa 50 g,619,627,98.72408293460924
+21,Alimentos y bebidas,Changomas,Crema de leche Las Tres Niñas 200 cm3,2839,2872,98.85097493036211
+35,Alimentos y bebidas,Changomas,Leche chocolatada Cindor 1 L,7785,7875,98.85714285714286
+8,Alimentos y bebidas,Changomas,Mayonesa Natura 500 g,3009,3039,99.01283316880553
+22,Alimentos y bebidas,Changomas,Yogur Ser vainilla 190 g,2840,2865,99.12739965095986
+12,Alimentos y bebidas,Changomas,Avena tradicional Morixe 400 g,2199,2199.5,99.97726756080928
+9,Alimentos y bebidas,Changomas,Salchichas Paladini 225 g,3429,3429,100
+13,Alimentos y bebidas,Changomas,Sal fina Celusal 500 g,1819,1819,100
+20,Alimentos y bebidas,Changomas,Dulce de leche La Serenisima 400 g,4019,4019,100
+31,Alimentos y bebidas,Changomas,Alimento en polvo a base de cacao Nesquik 800 g,13259,13259,100
+46,Cuidado personal,Changomas,Jabon de tocador Dove Original 90 g,2629,2629,100
+2,Alimentos y bebidas,Changomas,Leche La Serenisima entera 3% 1 L,2919,2915,100.13722126929675
+19,Alimentos y bebidas,Changomas,Manteca La Serenisima 200 g,5019,5010,100.17964071856287
+11,Alimentos y bebidas,Changomas,Atun al natural La Campagnola 170 g,6029,5994.5,100.57552756693636
+50,Cuidado personal,Changomas,Algodon comun Estrella 75 g,1449,1436.495,100.87052165165909
+5,Alimentos y bebidas,Changomas,Harina Favorita 000 1 kg,1249,1237,100.97008892481811
+29,Alimentos y bebidas,Changomas,Agua mineral Villavicencio sin gas 2 L,3199,3120,102.53205128205127
+15,Alimentos y bebidas,Changomas,Galletitas Chocolinas 250 g,2729,2659,102.63256863482513
+34,Alimentos y bebidas,Changomas,Pate Swift 85 g,1329,1294.5,102.66512166859792
+4,Alimentos y bebidas,Changomas,"Aceite Cañuelas girasol 1,5 L",6709,6529.5,102.74906194961329
+1,Alimentos y bebidas,Changomas,Yerba Amanda tradicional 500 g,2709,2575,105.20388349514562
+37,Limpieza,Changomas,Detergente Magistral 500 ml,4849,4559,106.36104408861593
+10,Alimentos y bebidas,Changomas,Pure de tomate La Campagnola 530 g,1359,1252.5,108.50299401197606
+14,Alimentos y bebidas,Changomas,Cafe instantaneo Dolca Original 170 g,14309,13145,108.8550779764169
+36,Limpieza,Changomas,Lavandina Ayudin 1 L,1479,1284.5,115.14207862981705
+6,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Arroz Ala largo fino 1 kg,1490,1936.25,76.95287282117495
+11,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Atun al natural La Campagnola 170 g,5150,5994.5,85.91208607890566
+41,Limpieza,Cooperativa Obrera Limitada de Consumo y Vivienda,Papel higienico Higienol Max Aloe 4 x 40 m,7045,7679.995,91.73183055457719
+4,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,"Aceite Cañuelas girasol 1,5 L",5990,6529.5,91.73749904280572
+9,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Salchichas Paladini 225 g,3165,3429,92.30096237970254
+31,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Alimento en polvo a base de cacao Nesquik 800 g,12299,13259,92.75963496492949
+1,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Yerba Amanda tradicional 500 g,2459,2575,95.49514563106796
+7,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,"Coca-Cola 2,25 L",5630,5869.5,95.91958429167732
+5,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Harina Favorita 000 1 kg,1190,1237,96.20048504446241
+10,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Pure de tomate La Campagnola 530 g,1225,1252.5,97.80439121756487
+18,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Mermelada BC ciruela 390 g,3990,4064,98.17913385826772
+8,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Mayonesa Natura 500 g,2990,3039,98.38762750904903
+13,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Sal fina Celusal 500 g,1790,1819,98.40571742715778
+32,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Caldo Knorr verdura x12,2949,2990,98.62876254180603
+12,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Avena tradicional Morixe 400 g,2199,2199.5,99.97726756080928
+3,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Fideos Lucchetti tallarin 500 g,1750,1749,100.05717552887363
+44,Cuidado personal,Cooperativa Obrera Limitada de Consumo y Vivienda,Acondicionador Plusbelle 970 cm3,6290,6284,100.09548058561425
+48,Cuidado personal,Cooperativa Obrera Limitada de Consumo y Vivienda,Cepillo dental Colgate Super Flex x2,3890,3884.5,100.14158836401081
+25,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Hamburguesas Paty clasicas x4 320 g,9186,9168,100.19633507853402
+34,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Pate Swift 85 g,1299,1294.5,100.34762456546929
+28,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Jugo Cepita naranja 1 L,3350,3337.5,100.374531835206
+49,Cuidado personal,Cooperativa Obrera Limitada de Consumo y Vivienda,Toalla higienica Siempre Libre con alas x16,3899,3882.495,100.42511323259914
+38,Limpieza,Cooperativa Obrera Limitada de Consumo y Vivienda,Jabon liquido para ropa Ala 800 cm3,4050,4029,100.52122114668651
+35,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Leche chocolatada Cindor 1 L,7960,7875,101.07936507936508
+43,Cuidado personal,Cooperativa Obrera Limitada de Consumo y Vivienda,Shampoo Sedal Ceramidas Hidratante 340 cm3,5950,5862,101.50119413169567
+14,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Cafe instantaneo Dolca Original 170 g,13390,13145,101.86382655001903
+45,Cuidado personal,Cooperativa Obrera Limitada de Consumo y Vivienda,Dentifrico Colgate Triple Accion 90 g,4150,4064.5,102.10357977611022
+29,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Agua mineral Villavicencio sin gas 2 L,3190,3120,102.24358974358974
+30,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Agua saborizada Levite pomelo 500 ml,2099,2049.5,102.41522322517686
+22,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Yogur Ser vainilla 190 g,2939,2865,102.58289703315882
+26,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Pure de papas Knorr 125 g,3199,3099.5,103.21019519277303
+40,Limpieza,Cooperativa Obrera Limitada de Consumo y Vivienda,Desinfectante aerosol Lysoform Original 360 cm3,5250,5067.495,103.60148357324476
+27,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Polenta Presto Pronta 490 g,1815,1750,103.71428571428571
+17,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Sopa crema de zapallo Knorr 70 g,2849,2744.5,103.80761523046091
+21,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Crema de leche Las Tres Niñas 200 cm3,2990,2872,104.10863509749304
+20,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Dulce de leche La Serenisima 400 g,4190,4019,104.25478974869371
+23,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Tapa pascualina criolla La Salteña x2 400 g,2920,2799.5,104.30434006072514
+33,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Tomate perita Arcor 400 g,1649,1580.5,104.33407149636191
+46,Cuidado personal,Cooperativa Obrera Limitada de Consumo y Vivienda,Jabon de tocador Dove Original 90 g,2750,2629,104.60251046025104
+50,Cuidado personal,Cooperativa Obrera Limitada de Consumo y Vivienda,Algodon comun Estrella 75 g,1507,1436.495,104.90812707318857
+47,Cuidado personal,Cooperativa Obrera Limitada de Consumo y Vivienda,Desodorante Axe Marine aerosol 150 ml,5150,4904.495,105.00571414590085
+16,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Te La Virginia 25 saquitos,1090,1029.5,105.87663914521612
+2,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Leche La Serenisima entera 3% 1 L,3125,2915,107.2041166380789
+15,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Galletitas Chocolinas 250 g,2890,2659,108.68747649492289
+42,Limpieza,Cooperativa Obrera Limitada de Consumo y Vivienda,Aromatizante Poett lavanda 360 ml,4650,4172.5,111.44397843019773
+24,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Levadura fresca Calsa 50 g,699,627,111.48325358851675
+19,Alimentos y bebidas,Cooperativa Obrera Limitada de Consumo y Vivienda,Manteca La Serenisima 200 g,5590,5010,111.57684630738522
+39,Limpieza,Cooperativa Obrera Limitada de Consumo y Vivienda,Limpiador Ayudin lavanda 900 ml,3390,2999.5,113.01883647274546
+37,Limpieza,Cooperativa Obrera Limitada de Consumo y Vivienda,Detergente Magistral 500 ml,5249,4559,115.13489800394822
+36,Limpieza,Cooperativa Obrera Limitada de Consumo y Vivienda,Lavandina Ayudin 1 L,1609,1284.5,125.26274815103153
+50,Cuidado personal,Disco,Algodon comun Estrella 75 g,1394,1436.495,97.04175788986387
+29,Alimentos y bebidas,Disco,Agua mineral Villavicencio sin gas 2 L,3050,3120,97.75641025641025
+34,Alimentos y bebidas,Disco,Pate Swift 85 g,1284,1294.5,99.18887601390497
+37,Limpieza,Disco,Detergente Magistral 500 ml,4524,4559,99.23228778240842
+36,Limpieza,Disco,Lavandina Ayudin 1 L,1278.5,1284.5,99.53289217594394
+28,Alimentos y bebidas,Disco,Jugo Cepita naranja 1 L,3325,3337.5,99.625468164794
+6,Alimentos y bebidas,Disco,Arroz Ala largo fino 1 kg,1932.5,1936.25,99.8063266623628
+8,Alimentos y bebidas,Disco,Mayonesa Natura 500 g,3036.5,3039,99.91773609740045
+2,Alimentos y bebidas,Disco,Leche La Serenisima entera 3% 1 L,2915,2915,100
+19,Alimentos y bebidas,Disco,Manteca La Serenisima 200 g,5010,5010,100
+27,Alimentos y bebidas,Disco,Polenta Presto Pronta 490 g,1750,1750,100
+32,Alimentos y bebidas,Disco,Caldo Knorr verdura x12,3000,2990,100.33444816053512
+7,Alimentos y bebidas,Disco,"Coca-Cola 2,25 L",5900,5869.5,100.51963540335633
+20,Alimentos y bebidas,Disco,Dulce de leche La Serenisima 400 g,4050,4019,100.77133615327196
+33,Alimentos y bebidas,Disco,Tomate perita Arcor 400 g,1600,1580.5,101.23378677633661
+48,Cuidado personal,Disco,Cepillo dental Colgate Super Flex x2,3950,3884.5,101.6861886986742
+18,Alimentos y bebidas,Disco,Mermelada BC ciruela 390 g,4162,4064,102.41141732283465
+46,Cuidado personal,Disco,Jabon de tocador Dove Original 90 g,2700,2629,102.70064663370103
+31,Alimentos y bebidas,Disco,Alimento en polvo a base de cacao Nesquik 800 g,13650,13259,102.94894034240893
+43,Cuidado personal,Disco,Shampoo Sedal Ceramidas Hidratante 340 cm3,6050,5862,103.20709655407711
+45,Cuidado personal,Disco,Dentifrico Colgate Triple Accion 90 g,4200,4064.5,103.33374338787058
+41,Limpieza,Disco,Papel higienico Higienol Max Aloe 4 x 40 m,7950,7679.995,103.51569239302891
+23,Alimentos y bebidas,Disco,Tapa pascualina criolla La Salteña x2 400 g,2900,2799.5,103.58992677263797
+24,Alimentos y bebidas,Disco,Levadura fresca Calsa 50 g,650,627,103.6682615629984
+42,Limpieza,Disco,Aromatizante Poett lavanda 360 ml,4350,4172.5,104.25404433792691
+9,Alimentos y bebidas,Disco,Salchichas Paladini 225 g,3575,3429,104.2578011081948
+21,Alimentos y bebidas,Disco,Crema de leche Las Tres Niñas 200 cm3,3000,2872,104.45682451253482
+40,Limpieza,Disco,Desinfectante aerosol Lysoform Original 360 cm3,5300,5067.495,104.58816436918043
+11,Alimentos y bebidas,Disco,Atun al natural La Campagnola 170 g,6278,5994.5,104.72933522395529
+30,Alimentos y bebidas,Disco,Agua saborizada Levite pomelo 500 ml,2150,2049.5,104.90363503293487
+25,Alimentos y bebidas,Disco,Hamburguesas Paty clasicas x4 320 g,9650,9168,105.25741710296683
+17,Alimentos y bebidas,Disco,Sopa crema de zapallo Knorr 70 g,2900,2744.5,105.6658772089634
+3,Alimentos y bebidas,Disco,Fideos Lucchetti tallarin 500 g,1850,1749,105.77472841623785
+15,Alimentos y bebidas,Disco,Galletitas Chocolinas 250 g,2836,2659,106.65663783377211
+38,Limpieza,Disco,Jabon liquido para ropa Ala 800 cm3,4300,4029,106.72623479771654
+12,Alimentos y bebidas,Disco,Avena tradicional Morixe 400 g,2350,2199.5,106.84246419640829
+49,Cuidado personal,Disco,Toalla higienica Siempre Libre con alas x16,4150,3882.495,106.89002819063515
+13,Alimentos y bebidas,Disco,Sal fina Celusal 500 g,1950,1819,107.20175920835624
+44,Cuidado personal,Disco,Acondicionador Plusbelle 970 cm3,6750,6284,107.41565881604073
+4,Alimentos y bebidas,Disco,"Aceite Cañuelas girasol 1,5 L",7050,6529.5,107.97151389846083
+26,Alimentos y bebidas,Disco,Pure de papas Knorr 125 g,3350,3099.5,108.08194870140346
+35,Alimentos y bebidas,Disco,Leche chocolatada Cindor 1 L,8530,7875,108.31746031746033
+39,Limpieza,Disco,Limpiador Ayudin lavanda 900 ml,3250,2999.5,108.35139189864978
+5,Alimentos y bebidas,Disco,Harina Favorita 000 1 kg,1350,1237,109.13500404203718
+47,Cuidado personal,Disco,Desodorante Axe Marine aerosol 150 ml,5400,4904.495,110.10307891026498
+14,Alimentos y bebidas,Disco,Cafe instantaneo Dolca Original 170 g,14650,13145,111.4492202358311
+10,Alimentos y bebidas,Disco,Pure de tomate La Campagnola 530 g,1405,1252.5,112.17564870259483
+1,Alimentos y bebidas,Disco,Yerba Amanda tradicional 500 g,2900,2575,112.62135922330097
+22,Alimentos y bebidas,Disco,Yogur Ser vainilla 190 g,3300,2865,115.18324607329843
+16,Alimentos y bebidas,Disco,Te La Virginia 25 saquitos,1200,1029.5,116.56143759106364
+14,Alimentos y bebidas,Express,Cafe instantaneo Dolca Original 170 g,11535,13145,87.75199695701788
+45,Cuidado personal,Express,Dentifrico Colgate Triple Accion 90 g,3790,4064.5,93.2464017714356
+29,Alimentos y bebidas,Express,Agua mineral Villavicencio sin gas 2 L,3050,3120,97.75641025641025
+5,Alimentos y bebidas,Express,Harina Favorita 000 1 kg,1225,1237,99.02991107518189
+11,Alimentos y bebidas,Express,Atun al natural La Campagnola 170 g,5989,5994.5,99.90824922845943
+4,Alimentos y bebidas,Express,"Aceite Cañuelas girasol 1,5 L",6529,6529.5,99.9923424458228
+19,Alimentos y bebidas,Express,Manteca La Serenisima 200 g,5010,5010,100
+38,Limpieza,Express,Jabon liquido para ropa Ala 800 cm3,4029,4029,100
+41,Limpieza,Express,Papel higienico Higienol Max Aloe 4 x 40 m,7680,7679.995,100.00006510420904
+8,Alimentos y bebidas,Express,Mayonesa Natura 500 g,3040,3039,100.03290556103981
+10,Alimentos y bebidas,Express,Pure de tomate La Campagnola 530 g,1255,1252.5,100.1996007984032
+7,Alimentos y bebidas,Express,"Coca-Cola 2,25 L",5900,5869.5,100.51963540335633
+13,Alimentos y bebidas,Express,Sal fina Celusal 500 g,1839,1819,101.09950522264981
+21,Alimentos y bebidas,Express,Crema de leche Las Tres Niñas 200 cm3,2905,2872,101.14902506963787
+31,Alimentos y bebidas,Express,Alimento en polvo a base de cacao Nesquik 800 g,13420,13259,101.2142695527566
+15,Alimentos y bebidas,Express,Galletitas Chocolinas 250 g,2699,2659,101.50432493418577
+50,Cuidado personal,Express,Algodon comun Estrella 75 g,1459,1436.495,101.56666051744003
+35,Alimentos y bebidas,Express,Leche chocolatada Cindor 1 L,8019,7875,101.82857142857142
+22,Alimentos y bebidas,Express,Yogur Ser vainilla 190 g,2925,2865,102.09424083769633
+40,Limpieza,Express,Desinfectante aerosol Lysoform Original 360 cm3,5199,5067.495,102.59506916139038
+9,Alimentos y bebidas,Express,Salchichas Paladini 225 g,3519,3429,102.6246719160105
+36,Limpieza,Express,Lavandina Ayudin 1 L,1319,1284.5,102.6858699883223
+25,Alimentos y bebidas,Express,Hamburguesas Paty clasicas x4 320 g,9425,9168,102.80322862129145
+3,Alimentos y bebidas,Express,Fideos Lucchetti tallarin 500 g,1799,1749,102.8587764436821
+43,Cuidado personal,Express,Shampoo Sedal Ceramidas Hidratante 340 cm3,6030,5862,102.86591606960083
+24,Alimentos y bebidas,Express,Levadura fresca Calsa 50 g,645,627,102.87081339712918
+2,Alimentos y bebidas,Express,Leche La Serenisima entera 3% 1 L,2999,2915,102.88164665523156
+20,Alimentos y bebidas,Express,Dulce de leche La Serenisima 400 g,4135,4019,102.88629012192088
+26,Alimentos y bebidas,Express,Pure de papas Knorr 125 g,3189,3099.5,102.88756251008226
+12,Alimentos y bebidas,Express,Avena tradicional Morixe 400 g,2265,2199.5,102.977949533985
+37,Limpieza,Express,Detergente Magistral 500 ml,4695,4559,102.98311033121298
+49,Cuidado personal,Express,Toalla higienica Siempre Libre con alas x16,3999,3882.495,103.00077656249395
+32,Alimentos y bebidas,Express,Caldo Knorr verdura x12,3080,2990,103.01003344481605
+39,Limpieza,Express,Limpiador Ayudin lavanda 900 ml,3090,2999.5,103.0171695282547
+33,Alimentos y bebidas,Express,Tomate perita Arcor 400 g,1629,1580.5,103.0686491616577
+17,Alimentos y bebidas,Express,Sopa crema de zapallo Knorr 70 g,2829,2744.5,103.07888504281291
+44,Cuidado personal,Express,Acondicionador Plusbelle 970 cm3,6479,6284,103.10311903246341
+34,Alimentos y bebidas,Express,Pate Swift 85 g,1335,1294.5,103.12862108922364
+23,Alimentos y bebidas,Express,Tapa pascualina criolla La Salteña x2 400 g,2890,2799.5,103.2327201285944
+28,Alimentos y bebidas,Express,Jugo Cepita naranja 1 L,3450,3337.5,103.37078651685394
+27,Alimentos y bebidas,Express,Polenta Presto Pronta 490 g,1809,1750,103.37142857142858
+42,Limpieza,Express,Aromatizante Poett lavanda 360 ml,4315,4172.5,103.41521869382863
+47,Cuidado personal,Express,Desodorante Axe Marine aerosol 150 ml,5079,4904.495,103.55806255282145
+6,Alimentos y bebidas,Express,Arroz Ala largo fino 1 kg,2009,1936.25,103.75726275016139
+48,Cuidado personal,Express,Cepillo dental Colgate Super Flex x2,4039,3884.5,103.97734586175827
+1,Alimentos y bebidas,Express,Yerba Amanda tradicional 500 g,2679,2575,104.03883495145632
+16,Alimentos y bebidas,Express,Te La Virginia 25 saquitos,1079,1029.5,104.80815930063136
+18,Alimentos y bebidas,Express,Mermelada BC ciruela 390 g,4285,4064,105.43799212598427
+46,Cuidado personal,Express,Jabon de tocador Dove Original 90 g,2820,2629,107.26511981742107
+30,Alimentos y bebidas,Express,Agua saborizada Levite pomelo 500 ml,2265,2049.5,110.5147596974872
+6,Alimentos y bebidas,HiperChangomas,Arroz Ala largo fino 1 kg,1479,1936.25,76.38476436410588
+16,Alimentos y bebidas,HiperChangomas,Te La Virginia 25 saquitos,949,1029.5,92.18067022826615
+45,Cuidado personal,HiperChangomas,Dentifrico Colgate Triple Accion 90 g,3789,4064.5,93.22179849920039
+19,Alimentos y bebidas,HiperChangomas,Manteca La Serenisima 200 g,4759,5010,94.99001996007983
+10,Alimentos y bebidas,HiperChangomas,Pure de tomate La Campagnola 530 g,1219,1252.5,97.3253493013972
+30,Alimentos y bebidas,HiperChangomas,Agua saborizada Levite pomelo 500 ml,1999,2049.5,97.53598438643571
+15,Alimentos y bebidas,HiperChangomas,Galletitas Chocolinas 250 g,2619,2659,98.49567506581421
+17,Alimentos y bebidas,HiperChangomas,Sopa crema de zapallo Knorr 70 g,2709,2744.5,98.70650391692476
+42,Limpieza,HiperChangomas,Aromatizante Poett lavanda 360 ml,4119,4172.5,98.71779508687837
+43,Cuidado personal,HiperChangomas,Shampoo Sedal Ceramidas Hidratante 340 cm3,5789,5862,98.75469123166155
+25,Alimentos y bebidas,HiperChangomas,Hamburguesas Paty clasicas x4 320 g,9059,9168,98.8110820244328
+35,Alimentos y bebidas,HiperChangomas,Leche chocolatada Cindor 1 L,7785,7875,98.85714285714286
+32,Alimentos y bebidas,HiperChangomas,Caldo Knorr verdura x12,2959,2990,98.96321070234114
+44,Cuidado personal,HiperChangomas,Acondicionador Plusbelle 970 cm3,6219,6284,98.96562698917887
+39,Limpieza,HiperChangomas,Limpiador Ayudin lavanda 900 ml,2969,2999.5,98.98316386064344
+26,Alimentos y bebidas,HiperChangomas,Pure de papas Knorr 125 g,3069,3099.5,99.01597031779319
+22,Alimentos y bebidas,HiperChangomas,Yogur Ser vainilla 190 g,2840,2865,99.12739965095986
+49,Cuidado personal,HiperChangomas,Toalla higienica Siempre Libre con alas x16,3849,3882.495,99.13728156765174
+41,Limpieza,HiperChangomas,Papel higienico Higienol Max Aloe 4 x 40 m,7619,7679.995,99.20579375377197
+38,Limpieza,HiperChangomas,Jabon liquido para ropa Ala 800 cm3,3999,4029,99.2553983618764
+23,Alimentos y bebidas,HiperChangomas,Tapa pascualina criolla La Salteña x2 400 g,2779,2799.5,99.26772637971067
+3,Alimentos y bebidas,HiperChangomas,Fideos Lucchetti tallarin 500 g,1739,1749,99.42824471126357
+40,Limpieza,HiperChangomas,Desinfectante aerosol Lysoform Original 360 cm3,5039,5067.495,99.43769061439627
+28,Alimentos y bebidas,HiperChangomas,Jugo Cepita naranja 1 L,3319,3337.5,99.44569288389513
+47,Cuidado personal,HiperChangomas,Desodorante Axe Marine aerosol 150 ml,4879,4904.495,99.48017074133016
+7,Alimentos y bebidas,HiperChangomas,"Coca-Cola 2,25 L",5839,5869.5,99.48036459664367
+36,Limpieza,HiperChangomas,Lavandina Ayudin 1 L,1279,1284.5,99.57181782794862
+48,Cuidado personal,HiperChangomas,Cepillo dental Colgate Super Flex x2,3879,3884.5,99.85841163598919
+33,Alimentos y bebidas,HiperChangomas,Tomate perita Arcor 400 g,1579,1580.5,99.9050933248972
+12,Alimentos y bebidas,HiperChangomas,Avena tradicional Morixe 400 g,2199,2199.5,99.97726756080928
+8,Alimentos y bebidas,HiperChangomas,Mayonesa Natura 500 g,3039,3039,100
+9,Alimentos y bebidas,HiperChangomas,Salchichas Paladini 225 g,3429,3429,100
+13,Alimentos y bebidas,HiperChangomas,Sal fina Celusal 500 g,1819,1819,100
+20,Alimentos y bebidas,HiperChangomas,Dulce de leche La Serenisima 400 g,4019,4019,100
+31,Alimentos y bebidas,HiperChangomas,Alimento en polvo a base de cacao Nesquik 800 g,13259,13259,100
+37,Limpieza,HiperChangomas,Detergente Magistral 500 ml,4559,4559,100
+2,Alimentos y bebidas,HiperChangomas,Leche La Serenisima entera 3% 1 L,2919,2915,100.13722126929675
+24,Alimentos y bebidas,HiperChangomas,Levadura fresca Calsa 50 g,629,627,100.3189792663477
+27,Alimentos y bebidas,HiperChangomas,Polenta Presto Pronta 490 g,1759,1750,100.5142857142857
+11,Alimentos y bebidas,HiperChangomas,Atun al natural La Campagnola 170 g,6029,5994.5,100.57552756693636
+50,Cuidado personal,HiperChangomas,Algodon comun Estrella 75 g,1449,1436.495,100.87052165165909
+18,Alimentos y bebidas,HiperChangomas,Mermelada BC ciruela 390 g,4129,4064,101.59940944881889
+21,Alimentos y bebidas,HiperChangomas,Crema de leche Las Tres Niñas 200 cm3,2929,2872,101.98467966573817
+29,Alimentos y bebidas,HiperChangomas,Agua mineral Villavicencio sin gas 2 L,3199,3120,102.53205128205127
+4,Alimentos y bebidas,HiperChangomas,"Aceite Cañuelas girasol 1,5 L",6699,6529.5,102.59591086606939
+34,Alimentos y bebidas,HiperChangomas,Pate Swift 85 g,1329,1294.5,102.66512166859792
+46,Cuidado personal,HiperChangomas,Jabon de tocador Dove Original 90 g,2709,2629,103.04298212248003
+5,Alimentos y bebidas,HiperChangomas,Harina Favorita 000 1 kg,1289,1237,104.20371867421181
+1,Alimentos y bebidas,HiperChangomas,Yerba Amanda tradicional 500 g,2709,2575,105.20388349514562
+14,Alimentos y bebidas,HiperChangomas,Cafe instantaneo Dolca Original 170 g,14759,13145,112.2784328642069
+16,Alimentos y bebidas,Hipermercado Carrefour,Te La Virginia 25 saquitos,949,1029.5,92.18067022826615
+18,Alimentos y bebidas,Hipermercado Carrefour,Mermelada BC ciruela 390 g,3849,4064,94.70964566929135
+19,Alimentos y bebidas,Hipermercado Carrefour,Manteca La Serenisima 200 g,4770,5010,95.20958083832335
+47,Cuidado personal,Hipermercado Carrefour,Desodorante Axe Marine aerosol 150 ml,4689,4904.495,95.60617352041342
+31,Alimentos y bebidas,Hipermercado Carrefour,Alimento en polvo a base de cacao Nesquik 800 g,12705,13259,95.82170601101139
+50,Cuidado personal,Hipermercado Carrefour,Algodon comun Estrella 75 g,1390,1436.495,96.76330234355149
+1,Alimentos y bebidas,Hipermercado Carrefour,Yerba Amanda tradicional 500 g,2495,2575,96.89320388349515
+11,Alimentos y bebidas,Hipermercado Carrefour,Atun al natural La Campagnola 170 g,5809,5994.5,96.9054967053132
+5,Alimentos y bebidas,Hipermercado Carrefour,Harina Favorita 000 1 kg,1199,1237,96.928051738076
+30,Alimentos y bebidas,Hipermercado Carrefour,Agua saborizada Levite pomelo 500 ml,2000,2049.5,97.58477677482313
+29,Alimentos y bebidas,Hipermercado Carrefour,Agua mineral Villavicencio sin gas 2 L,3050,3120,97.75641025641025
+14,Alimentos y bebidas,Hipermercado Carrefour,Cafe instantaneo Dolca Original 170 g,12900,13145,98.13617344998097
+21,Alimentos y bebidas,Hipermercado Carrefour,Crema de leche Las Tres Niñas 200 cm3,2820,2872,98.18941504178274
+13,Alimentos y bebidas,Hipermercado Carrefour,Sal fina Celusal 500 g,1789,1819,98.35074216602528
+15,Alimentos y bebidas,Hipermercado Carrefour,Galletitas Chocolinas 250 g,2619,2659,98.49567506581421
+34,Alimentos y bebidas,Hipermercado Carrefour,Pate Swift 85 g,1279,1294.5,98.80262649671688
+35,Alimentos y bebidas,Hipermercado Carrefour,Leche chocolatada Cindor 1 L,7785,7875,98.85714285714286
+46,Cuidado personal,Hipermercado Carrefour,Jabon de tocador Dove Original 90 g,2599,2629,98.85888170406999
+22,Alimentos y bebidas,Hipermercado Carrefour,Yogur Ser vainilla 190 g,2840,2865,99.12739965095986
+36,Limpieza,Hipermercado Carrefour,Lavandina Ayudin 1 L,1279,1284.5,99.57181782794862
+42,Limpieza,Hipermercado Carrefour,Aromatizante Poett lavanda 360 ml,4155,4172.5,99.58058717795086
+24,Alimentos y bebidas,Hipermercado Carrefour,Levadura fresca Calsa 50 g,625,627,99.68102073365232
+9,Alimentos y bebidas,Hipermercado Carrefour,Salchichas Paladini 225 g,3420,3429,99.73753280839895
+43,Cuidado personal,Hipermercado Carrefour,Shampoo Sedal Ceramidas Hidratante 340 cm3,5849,5862,99.77823268509042
+17,Alimentos y bebidas,Hipermercado Carrefour,Sopa crema de zapallo Knorr 70 g,2739,2744.5,99.79959919839679
+25,Alimentos y bebidas,Hipermercado Carrefour,Hamburguesas Paty clasicas x4 320 g,9150,9168,99.80366492146598
+20,Alimentos y bebidas,Hipermercado Carrefour,Dulce de leche La Serenisima 400 g,4015,4019,99.90047275441653
+33,Alimentos y bebidas,Hipermercado Carrefour,Tomate perita Arcor 400 g,1579,1580.5,99.9050933248972
+44,Cuidado personal,Hipermercado Carrefour,Acondicionador Plusbelle 970 cm3,6279,6284,99.92043284532144
+49,Cuidado personal,Hipermercado Carrefour,Toalla higienica Siempre Libre con alas x16,3880,3882.495,99.93573719991913
+12,Alimentos y bebidas,Hipermercado Carrefour,Avena tradicional Morixe 400 g,2199,2199.5,99.97726756080928
+23,Alimentos y bebidas,Hipermercado Carrefour,Tapa pascualina criolla La Salteña x2 400 g,2799,2799.5,99.98213966779782
+39,Limpieza,Hipermercado Carrefour,Limpiador Ayudin lavanda 900 ml,2999,2999.5,99.98333055509252
+26,Alimentos y bebidas,Hipermercado Carrefour,Pure de papas Knorr 125 g,3099,3099.5,99.98386836586546
+4,Alimentos y bebidas,Hipermercado Carrefour,"Aceite Cañuelas girasol 1,5 L",6529,6529.5,99.9923424458228
+2,Alimentos y bebidas,Hipermercado Carrefour,Leche La Serenisima entera 3% 1 L,2915,2915,100
+3,Alimentos y bebidas,Hipermercado Carrefour,Fideos Lucchetti tallarin 500 g,1749,1749,100
+8,Alimentos y bebidas,Hipermercado Carrefour,Mayonesa Natura 500 g,3039,3039,100
+27,Alimentos y bebidas,Hipermercado Carrefour,Polenta Presto Pronta 490 g,1750,1750,100
+32,Alimentos y bebidas,Hipermercado Carrefour,Caldo Knorr verdura x12,2990,2990,100
+37,Limpieza,Hipermercado Carrefour,Detergente Magistral 500 ml,4559,4559,100
+38,Limpieza,Hipermercado Carrefour,Jabon liquido para ropa Ala 800 cm3,4029,4029,100
+41,Limpieza,Hipermercado Carrefour,Papel higienico Higienol Max Aloe 4 x 40 m,7680,7679.995,100.00006510420904
+6,Alimentos y bebidas,Hipermercado Carrefour,Arroz Ala largo fino 1 kg,1940,1936.25,100.19367333763718
+40,Limpieza,Hipermercado Carrefour,Desinfectante aerosol Lysoform Original 360 cm3,5085,5067.495,100.34543694665707
+28,Alimentos y bebidas,Hipermercado Carrefour,Jugo Cepita naranja 1 L,3350,3337.5,100.374531835206
+7,Alimentos y bebidas,Hipermercado Carrefour,"Coca-Cola 2,25 L",5900,5869.5,100.51963540335633
+48,Cuidado personal,Hipermercado Carrefour,Cepillo dental Colgate Super Flex x2,3925,3884.5,101.0426052258978
+45,Cuidado personal,Hipermercado Carrefour,Dentifrico Colgate Triple Accion 90 g,4155,4064.5,102.22659613728626
+10,Alimentos y bebidas,Hipermercado Carrefour,Pure de tomate La Campagnola 530 g,1325,1252.5,105.7884231536926
+29,Alimentos y bebidas,Jumbo,Agua mineral Villavicencio sin gas 2 L,3050,3120,97.75641025641025
+50,Cuidado personal,Jumbo,Algodon comun Estrella 75 g,1412,1436.495,98.29480784826958
+28,Alimentos y bebidas,Jumbo,Jugo Cepita naranja 1 L,3300,3337.5,98.87640449438202
+36,Limpieza,Jumbo,Lavandina Ayudin 1 L,1279,1284.5,99.57181782794862
+2,Alimentos y bebidas,Jumbo,Leche La Serenisima entera 3% 1 L,2915,2915,100
+19,Alimentos y bebidas,Jumbo,Manteca La Serenisima 200 g,5010,5010,100
+27,Alimentos y bebidas,Jumbo,Polenta Presto Pronta 490 g,1750,1750,100
+37,Limpieza,Jumbo,Detergente Magistral 500 ml,4559,4559,100
+32,Alimentos y bebidas,Jumbo,Caldo Knorr verdura x12,3000,2990,100.33444816053512
+8,Alimentos y bebidas,Jumbo,Mayonesa Natura 500 g,3054,3039,100.49358341559724
+7,Alimentos y bebidas,Jumbo,"Coca-Cola 2,25 L",5900,5869.5,100.51963540335633
+20,Alimentos y bebidas,Jumbo,Dulce de leche La Serenisima 400 g,4050,4019,100.77133615327196
+6,Alimentos y bebidas,Jumbo,Arroz Ala largo fino 1 kg,1953,1936.25,100.86507424144608
+33,Alimentos y bebidas,Jumbo,Tomate perita Arcor 400 g,1600,1580.5,101.23378677633661
+34,Alimentos y bebidas,Jumbo,Pate Swift 85 g,1314,1294.5,101.5063731170336
+48,Cuidado personal,Jumbo,Cepillo dental Colgate Super Flex x2,3950,3884.5,101.6861886986742
+42,Limpieza,Jumbo,Aromatizante Poett lavanda 360 ml,4250,4172.5,101.85739964050329
+18,Alimentos y bebidas,Jumbo,Mermelada BC ciruela 390 g,4162,4064,102.41141732283465
+31,Alimentos y bebidas,Jumbo,Alimento en polvo a base de cacao Nesquik 800 g,13650,13259,102.94894034240893
+43,Cuidado personal,Jumbo,Shampoo Sedal Ceramidas Hidratante 340 cm3,6050,5862,103.20709655407711
+45,Cuidado personal,Jumbo,Dentifrico Colgate Triple Accion 90 g,4200,4064.5,103.33374338787058
+23,Alimentos y bebidas,Jumbo,Tapa pascualina criolla La Salteña x2 400 g,2900,2799.5,103.58992677263797
+24,Alimentos y bebidas,Jumbo,Levadura fresca Calsa 50 g,650,627,103.6682615629984
+40,Limpieza,Jumbo,Desinfectante aerosol Lysoform Original 360 cm3,5275,5067.495,104.09482397121262
+41,Limpieza,Jumbo,Papel higienico Higienol Max Aloe 4 x 40 m,8000,7679.995,104.1667344835511
+39,Limpieza,Jumbo,Limpiador Ayudin lavanda 900 ml,3125,2999.5,104.18403067177864
+13,Alimentos y bebidas,Jumbo,Sal fina Celusal 500 g,1900,1819,104.45299615173171
+21,Alimentos y bebidas,Jumbo,Crema de leche Las Tres Niñas 200 cm3,3000,2872,104.45682451253482
+11,Alimentos y bebidas,Jumbo,Atun al natural La Campagnola 170 g,6278,5994.5,104.72933522395529
+30,Alimentos y bebidas,Jumbo,Agua saborizada Levite pomelo 500 ml,2150,2049.5,104.90363503293487
+3,Alimentos y bebidas,Jumbo,Fideos Lucchetti tallarin 500 g,1850,1749,105.77472841623785
+44,Cuidado personal,Jumbo,Acondicionador Plusbelle 970 cm3,6650,6284,105.82431572246978
+9,Alimentos y bebidas,Jumbo,Salchichas Paladini 225 g,3650,3429,106.44502770487023
+26,Alimentos y bebidas,Jumbo,Pure de papas Knorr 125 g,3300,3099.5,106.46878528794967
+46,Cuidado personal,Jumbo,Jabon de tocador Dove Original 90 g,2800,2629,106.50437428680107
+15,Alimentos y bebidas,Jumbo,Galletitas Chocolinas 250 g,2836,2659,106.65663783377211
+38,Limpieza,Jumbo,Jabon liquido para ropa Ala 800 cm3,4300,4029,106.72623479771654
+12,Alimentos y bebidas,Jumbo,Avena tradicional Morixe 400 g,2350,2199.5,106.84246419640829
+49,Cuidado personal,Jumbo,Toalla higienica Siempre Libre con alas x16,4150,3882.495,106.89002819063515
+17,Alimentos y bebidas,Jumbo,Sopa crema de zapallo Knorr 70 g,2950,2744.5,107.48770267808342
+35,Alimentos y bebidas,Jumbo,Leche chocolatada Cindor 1 L,8530,7875,108.31746031746033
+5,Alimentos y bebidas,Jumbo,Harina Favorita 000 1 kg,1350,1237,109.13500404203718
+4,Alimentos y bebidas,Jumbo,"Aceite Cañuelas girasol 1,5 L",7150,6529.5,109.50302473389999
+47,Cuidado personal,Jumbo,Desodorante Axe Marine aerosol 150 ml,5400,4904.495,110.10307891026498
+25,Alimentos y bebidas,Jumbo,Hamburguesas Paty clasicas x4 320 g,10100,9168,110.16579406631763
+14,Alimentos y bebidas,Jumbo,Cafe instantaneo Dolca Original 170 g,14650,13145,111.4492202358311
+10,Alimentos y bebidas,Jumbo,Pure de tomate La Campagnola 530 g,1405,1252.5,112.17564870259483
+1,Alimentos y bebidas,Jumbo,Yerba Amanda tradicional 500 g,2900,2575,112.62135922330097
+22,Alimentos y bebidas,Jumbo,Yogur Ser vainilla 190 g,3275,2865,114.31064572425828
+16,Alimentos y bebidas,Jumbo,Te La Virginia 25 saquitos,1200,1029.5,116.56143759106364
+46,Cuidado personal,La Anonima,Jabon de tocador Dove Original 90 g,2300,2629,87.48573602130088
+48,Cuidado personal,La Anonima,Cepillo dental Colgate Super Flex x2,3500,3884.5,90.10168618869866
+9,Alimentos y bebidas,La Anonima,Salchichas Paladini 225 g,3200,3429,93.32166812481773
+27,Alimentos y bebidas,La Anonima,Polenta Presto Pronta 490 g,1650,1750,94.28571428571428
+3,Alimentos y bebidas,La Anonima,Fideos Lucchetti tallarin 500 g,1650,1749,94.33962264150944
+15,Alimentos y bebidas,La Anonima,Galletitas Chocolinas 250 g,2550,2659,95.90071455434374
+7,Alimentos y bebidas,La Anonima,"Coca-Cola 2,25 L",5700,5869.5,97.11219013544596
+1,Alimentos y bebidas,La Anonima,Yerba Amanda tradicional 500 g,2550,2575,99.02912621359224
+10,Alimentos y bebidas,La Anonima,Pure de tomate La Campagnola 530 g,1250,1252.5,99.8003992015968
+11,Alimentos y bebidas,La Anonima,Atun al natural La Campagnola 170 g,6000,5994.5,100.09175077154057
+25,Alimentos y bebidas,La Anonima,Hamburguesas Paty clasicas x4 320 g,9200,9168,100.34904013961605
+38,Limpieza,La Anonima,Jabon liquido para ropa Ala 800 cm3,4050,4029,100.52122114668651
+40,Limpieza,La Anonima,Desinfectante aerosol Lysoform Original 360 cm3,5100,5067.495,100.64144118543778
+50,Cuidado personal,La Anonima,Algodon comun Estrella 75 g,1450,1436.495,100.94013553823717
+41,Limpieza,La Anonima,Papel higienico Higienol Max Aloe 4 x 40 m,7850,7679.995,102.21360821198451
+21,Alimentos y bebidas,La Anonima,Crema de leche Las Tres Niñas 200 cm3,2950,2872,102.71587743732591
+2,Alimentos y bebidas,La Anonima,Leche La Serenisima entera 3% 1 L,3000,2915,102.91595197255575
+43,Cuidado personal,La Anonima,Shampoo Sedal Ceramidas Hidratante 340 cm3,6050,5862,103.20709655407711
+28,Alimentos y bebidas,La Anonima,Jugo Cepita naranja 1 L,3450,3337.5,103.37078651685394
+8,Alimentos y bebidas,La Anonima,Mayonesa Natura 500 g,3150,3039,103.65251727541956
+35,Alimentos y bebidas,La Anonima,Leche chocolatada Cindor 1 L,8200,7875,104.12698412698414
+34,Alimentos y bebidas,La Anonima,Pate Swift 85 g,1350,1294.5,104.28736964078796
+20,Alimentos y bebidas,La Anonima,Dulce de leche La Serenisima 400 g,4200,4019,104.5036078626524
+36,Limpieza,La Anonima,Lavandina Ayudin 1 L,1350,1284.5,105.09926041261191
+18,Alimentos y bebidas,La Anonima,Mermelada BC ciruela 390 g,4306.67,4064,105.97121062992126
+47,Cuidado personal,La Anonima,Desodorante Axe Marine aerosol 150 ml,5200,4904.495,106.02518709877369
+44,Cuidado personal,La Anonima,Acondicionador Plusbelle 970 cm3,6700,6284,106.61998726925526
+16,Alimentos y bebidas,La Anonima,Te La Virginia 25 saquitos,1100,1029.5,106.84798445847498
+49,Cuidado personal,La Anonima,Toalla higienica Siempre Libre con alas x16,4150,3882.495,106.89002819063515
+32,Alimentos y bebidas,La Anonima,Caldo Knorr verdura x12,3200,2990,107.02341137123746
+22,Alimentos y bebidas,La Anonima,Yogur Ser vainilla 190 g,3100,2865,108.20244328097732
+39,Limpieza,La Anonima,Limpiador Ayudin lavanda 900 ml,3250,2999.5,108.35139189864978
+31,Alimentos y bebidas,La Anonima,Alimento en polvo a base de cacao Nesquik 800 g,14446.15,13259,108.95354099102497
+19,Alimentos y bebidas,La Anonima,Manteca La Serenisima 200 g,5500,5010,109.78043912175647
+33,Alimentos y bebidas,La Anonima,Tomate perita Arcor 400 g,1750,1580.5,110.72445428661817
+42,Limpieza,La Anonima,Aromatizante Poett lavanda 360 ml,4650,4172.5,111.44397843019773
+24,Alimentos y bebidas,La Anonima,Levadura fresca Calsa 50 g,700,627,111.6427432216906
+13,Alimentos y bebidas,La Anonima,Sal fina Celusal 500 g,2046.15,1819,112.4876305662452
+23,Alimentos y bebidas,La Anonima,Tapa pascualina criolla La Salteña x2 400 g,3150,2799.5,112.52009287372746
+26,Alimentos y bebidas,La Anonima,Pure de papas Knorr 125 g,3500,3099.5,112.9214389417648
+5,Alimentos y bebidas,La Anonima,Harina Favorita 000 1 kg,1400,1237,113.1770412287793
+12,Alimentos y bebidas,La Anonima,Avena tradicional Morixe 400 g,2500,2199.5,113.66219595362583
+29,Alimentos y bebidas,La Anonima,Agua mineral Villavicencio sin gas 2 L,3550,3120,113.78205128205127
+17,Alimentos y bebidas,La Anonima,Sopa crema de zapallo Knorr 70 g,3146.67,2744.5,114.65367097832029
+14,Alimentos y bebidas,La Anonima,Cafe instantaneo Dolca Original 170 g,15250,13145,116.01369341955117
+4,Alimentos y bebidas,La Anonima,"Aceite Cañuelas girasol 1,5 L",7600,6529.5,116.39482349337622
+30,Alimentos y bebidas,La Anonima,Agua saborizada Levite pomelo 500 ml,2400,2049.5,117.10173212978776
+45,Cuidado personal,La Anonima,Dentifrico Colgate Triple Accion 90 g,4800,4064.5,118.09570672899497
+37,Limpieza,La Anonima,Detergente Magistral 500 ml,5500,4559,120.64049133581926
+6,Alimentos y bebidas,La Anonima,Arroz Ala largo fino 1 kg,2346.67,1936.25,121.19664299548096
+14,Alimentos y bebidas,Market,Cafe instantaneo Dolca Original 170 g,11200,13145,85.20349942944085
+16,Alimentos y bebidas,Market,Te La Virginia 25 saquitos,949,1029.5,92.18067022826615
+45,Cuidado personal,Market,Dentifrico Colgate Triple Accion 90 g,3789,4064.5,93.22179849920039
+18,Alimentos y bebidas,Market,Mermelada BC ciruela 390 g,3849,4064,94.70964566929135
+31,Alimentos y bebidas,Market,Alimento en polvo a base de cacao Nesquik 800 g,12705,13259,95.82170601101139
+47,Cuidado personal,Market,Desodorante Axe Marine aerosol 150 ml,4705,4904.495,95.93240486533273
+5,Alimentos y bebidas,Market,Harina Favorita 000 1 kg,1189,1237,96.11964430072757
+50,Cuidado personal,Market,Algodon comun Estrella 75 g,1390,1436.495,96.76330234355149
+1,Alimentos y bebidas,Market,Yerba Amanda tradicional 500 g,2495,2575,96.89320388349515
+11,Alimentos y bebidas,Market,Atun al natural La Campagnola 170 g,5809,5994.5,96.9054967053132
+48,Cuidado personal,Market,Cepillo dental Colgate Super Flex x2,3790,3884.5,97.56725447290513
+30,Alimentos y bebidas,Market,Agua saborizada Levite pomelo 500 ml,2000,2049.5,97.58477677482313
+29,Alimentos y bebidas,Market,Agua mineral Villavicencio sin gas 2 L,3050,3120,97.75641025641025
+13,Alimentos y bebidas,Market,Sal fina Celusal 500 g,1785,1819,98.13084112149532
+21,Alimentos y bebidas,Market,Crema de leche Las Tres Niñas 200 cm3,2819,2872,98.15459610027855
+15,Alimentos y bebidas,Market,Galletitas Chocolinas 250 g,2619,2659,98.49567506581421
+35,Alimentos y bebidas,Market,Leche chocolatada Cindor 1 L,7785,7875,98.85714285714286
+34,Alimentos y bebidas,Market,Pate Swift 85 g,1280,1294.5,98.8798764001545
+39,Limpieza,Market,Limpiador Ayudin lavanda 900 ml,2969,2999.5,98.98316386064344
+22,Alimentos y bebidas,Market,Yogur Ser vainilla 190 g,2840,2865,99.12739965095986
+46,Cuidado personal,Market,Jabon de tocador Dove Original 90 g,2609,2629,99.23925446937999
+40,Limpieza,Market,Desinfectante aerosol Lysoform Original 360 cm3,5039,5067.495,99.43769061439627
+36,Limpieza,Market,Lavandina Ayudin 1 L,1279,1284.5,99.57181782794862
+42,Limpieza,Market,Aromatizante Poett lavanda 360 ml,4155,4172.5,99.58058717795086
+24,Alimentos y bebidas,Market,Levadura fresca Calsa 50 g,625,627,99.68102073365232
+9,Alimentos y bebidas,Market,Salchichas Paladini 225 g,3420,3429,99.73753280839895
+17,Alimentos y bebidas,Market,Sopa crema de zapallo Knorr 70 g,2739,2744.5,99.79959919839679
+25,Alimentos y bebidas,Market,Hamburguesas Paty clasicas x4 320 g,9150,9168,99.80366492146598
+20,Alimentos y bebidas,Market,Dulce de leche La Serenisima 400 g,4015,4019,99.90047275441653
+33,Alimentos y bebidas,Market,Tomate perita Arcor 400 g,1579,1580.5,99.9050933248972
+44,Cuidado personal,Market,Acondicionador Plusbelle 970 cm3,6279,6284,99.92043284532144
+49,Cuidado personal,Market,Toalla higienica Siempre Libre con alas x16,3880,3882.495,99.93573719991913
+12,Alimentos y bebidas,Market,Avena tradicional Morixe 400 g,2199,2199.5,99.97726756080928
+23,Alimentos y bebidas,Market,Tapa pascualina criolla La Salteña x2 400 g,2799,2799.5,99.98213966779782
+26,Alimentos y bebidas,Market,Pure de papas Knorr 125 g,3099,3099.5,99.98386836586546
+4,Alimentos y bebidas,Market,"Aceite Cañuelas girasol 1,5 L",6529,6529.5,99.9923424458228
+2,Alimentos y bebidas,Market,Leche La Serenisima entera 3% 1 L,2915,2915,100
+3,Alimentos y bebidas,Market,Fideos Lucchetti tallarin 500 g,1749,1749,100
+8,Alimentos y bebidas,Market,Mayonesa Natura 500 g,3039,3039,100
+19,Alimentos y bebidas,Market,Manteca La Serenisima 200 g,5010,5010,100
+27,Alimentos y bebidas,Market,Polenta Presto Pronta 490 g,1750,1750,100
+32,Alimentos y bebidas,Market,Caldo Knorr verdura x12,2990,2990,100
+37,Limpieza,Market,Detergente Magistral 500 ml,4559,4559,100
+38,Limpieza,Market,Jabon liquido para ropa Ala 800 cm3,4029,4029,100
+41,Limpieza,Market,Papel higienico Higienol Max Aloe 4 x 40 m,7680,7679.995,100.00006510420904
+43,Cuidado personal,Market,Shampoo Sedal Ceramidas Hidratante 340 cm3,5869,5862,100.1194131695667
+6,Alimentos y bebidas,Market,Arroz Ala largo fino 1 kg,1940,1936.25,100.19367333763718
+28,Alimentos y bebidas,Market,Jugo Cepita naranja 1 L,3350,3337.5,100.374531835206
+7,Alimentos y bebidas,Market,"Coca-Cola 2,25 L",5900,5869.5,100.51963540335633
+10,Alimentos y bebidas,Market,Pure de tomate La Campagnola 530 g,1325,1252.5,105.7884231536926
+31,Alimentos y bebidas,Maxi,Alimento en polvo a base de cacao Nesquik 800 g,7725,13259,58.26231239158307
+1,Alimentos y bebidas,Maxi,Yerba Amanda tradicional 500 g,1755,2575,68.15533980582525
+13,Alimentos y bebidas,Maxi,Sal fina Celusal 500 g,1275,1819,70.09345794392523
+28,Alimentos y bebidas,Maxi,Jugo Cepita naranja 1 L,2345,3337.5,70.2621722846442
+44,Cuidado personal,Maxi,Acondicionador Plusbelle 970 cm3,4425,6284,70.4169318905156
+41,Limpieza,Maxi,Papel higienico Higienol Max Aloe 4 x 40 m,5455,7679.995,71.0286920759714
+14,Alimentos y bebidas,Maxi,Cafe instantaneo Dolca Original 170 g,9579,13145,72.87181437809053
+5,Alimentos y bebidas,Maxi,Harina Favorita 000 1 kg,920,1237,74.37348423605498
+6,Alimentos y bebidas,Maxi,Arroz Ala largo fino 1 kg,1450,1936.25,74.88702388637832
+50,Cuidado personal,Maxi,Algodon comun Estrella 75 g,1079,1436.495,75.11338361776407
+34,Alimentos y bebidas,Maxi,Pate Swift 85 g,998.82,1294.5,77.15874855156432
+46,Cuidado personal,Maxi,Jabon de tocador Dove Original 90 g,2030,2629,77.21567135793077
+43,Cuidado personal,Maxi,Shampoo Sedal Ceramidas Hidratante 340 cm3,4539,5862,77.43091095189355
+42,Limpieza,Maxi,Aromatizante Poett lavanda 360 ml,3239,4172.5,77.62732174955063
+19,Alimentos y bebidas,Maxi,Manteca La Serenisima 200 g,3989,5010,79.62075848303394
+27,Alimentos y bebidas,Maxi,Polenta Presto Pronta 490 g,1409,1750,80.51428571428572
+38,Limpieza,Maxi,Jabon liquido para ropa Ala 800 cm3,3249,4029,80.6403574087863
+7,Alimentos y bebidas,Maxi,"Coca-Cola 2,25 L",4775,5869.5,81.35275577136042
+26,Alimentos y bebidas,Maxi,Pure de papas Knorr 125 g,2525,3099.5,81.46475237941604
+25,Alimentos y bebidas,Maxi,Hamburguesas Paty clasicas x4 320 g,7645,9168,83.38787085514834
+17,Alimentos y bebidas,Maxi,Sopa crema de zapallo Knorr 70 g,2309,2744.5,84.13190016396429
+37,Limpieza,Maxi,Detergente Magistral 500 ml,3839,4559,84.20706295240184
+3,Alimentos y bebidas,Maxi,Fideos Lucchetti tallarin 500 g,1485,1749,84.90566037735849
+21,Alimentos y bebidas,Maxi,Crema de leche Las Tres Niñas 200 cm3,2449,2872,85.2715877437326
+47,Cuidado personal,Maxi,Desodorante Axe Marine aerosol 150 ml,4245,4904.495,86.55325369890275
+32,Alimentos y bebidas,Maxi,Caldo Knorr verdura x12,2630,2990,87.95986622073578
+33,Alimentos y bebidas,Maxi,Tomate perita Arcor 400 g,1399,1580.5,88.51629231255932
+49,Cuidado personal,Maxi,Toalla higienica Siempre Libre con alas x16,3449,3882.495,88.83462824807245
+23,Alimentos y bebidas,Maxi,Tapa pascualina criolla La Salteña x2 400 g,2495,2799.5,89.123057688873
+2,Alimentos y bebidas,Maxi,Leche La Serenisima entera 3% 1 L,2639,2915,90.53173241852487
+22,Alimentos y bebidas,Maxi,Yogur Ser vainilla 190 g,2615,2865,91.2739965095986
+9,Alimentos y bebidas,Maxi,Salchichas Paladini 225 g,3149,3429,91.83435403907845
+36,Limpieza,Maxi,Lavandina Ayudin 1 L,1195,1284.5,93.03230829116387
+40,Limpieza,Maxi,Desinfectante aerosol Lysoform Original 360 cm3,4730,5067.495,93.34000329551387
+45,Cuidado personal,Maxi,Dentifrico Colgate Triple Accion 90 g,3795,4064.5,93.36941813261164
+18,Alimentos y bebidas,Maxi,Mermelada BC ciruela 390 g,3795,4064,93.38090551181102
+24,Alimentos y bebidas,Maxi,Levadura fresca Calsa 50 g,595,627,94.896331738437
+12,Alimentos y bebidas,Maxi,Avena tradicional Morixe 400 g,2089,2199.5,94.97613093884974
+39,Limpieza,Maxi,Limpiador Ayudin lavanda 900 ml,2849,2999.5,94.98249708284715
+48,Cuidado personal,Maxi,Cepillo dental Colgate Super Flex x2,3690,3884.5,94.99292058179945
+16,Alimentos y bebidas,Maxi,Te La Virginia 25 saquitos,985,1029.5,95.67751335599806
+4,Alimentos y bebidas,Maxi,"Aceite Cañuelas girasol 1,5 L",6249,6529.5,95.70411210659316
+29,Alimentos y bebidas,Maxi,Agua mineral Villavicencio sin gas 2 L,2989,3120,95.80128205128206
+11,Alimentos y bebidas,Maxi,Atun al natural La Campagnola 170 g,5780,5994.5,96.42171990991743
+15,Alimentos y bebidas,Maxi,Galletitas Chocolinas 250 g,2575,2659,96.84091763820986
+10,Alimentos y bebidas,Maxi,Pure de tomate La Campagnola 530 g,1215,1252.5,97.0059880239521
+20,Alimentos y bebidas,Maxi,Dulce de leche La Serenisima 400 g,3899,4019,97.01418263249565
+30,Alimentos y bebidas,Maxi,Agua saborizada Levite pomelo 500 ml,2000,2049.5,97.58477677482313
+8,Alimentos y bebidas,Maxi,Mayonesa Natura 500 g,3015,3039,99.21026653504443
+35,Alimentos y bebidas,Maxi,Leche chocolatada Cindor 1 L,8479,7875,107.66984126984127
+6,Alimentos y bebidas,SuperChangomas,Arroz Ala largo fino 1 kg,1479,1936.25,76.38476436410588
+16,Alimentos y bebidas,SuperChangomas,Te La Virginia 25 saquitos,949,1029.5,92.18067022826615
+45,Cuidado personal,SuperChangomas,Dentifrico Colgate Triple Accion 90 g,3789,4064.5,93.22179849920039
+42,Limpieza,SuperChangomas,Aromatizante Poett lavanda 360 ml,3989,4172.5,95.60215698022768
+25,Alimentos y bebidas,SuperChangomas,Hamburguesas Paty clasicas x4 320 g,8779,9168,95.75698080279233
+17,Alimentos y bebidas,SuperChangomas,Sopa crema de zapallo Knorr 70 g,2629,2744.5,95.79158316633266
+43,Cuidado personal,SuperChangomas,Shampoo Sedal Ceramidas Hidratante 340 cm3,5619,5862,95.8546571136131
+44,Cuidado personal,SuperChangomas,Acondicionador Plusbelle 970 cm3,6029,6284,95.94207511139402
+32,Alimentos y bebidas,SuperChangomas,Caldo Knorr verdura x12,2869,2990,95.95317725752508
+39,Limpieza,SuperChangomas,Limpiador Ayudin lavanda 900 ml,2879,2999.5,95.98266377729622
+3,Alimentos y bebidas,SuperChangomas,Fideos Lucchetti tallarin 500 g,1679,1749,95.99771297884504
+49,Cuidado personal,SuperChangomas,Toalla higienica Siempre Libre con alas x16,3729,3882.495,96.04648557177794
+23,Alimentos y bebidas,SuperChangomas,Tapa pascualina criolla La Salteña x2 400 g,2689,2799.5,96.05286658331845
+26,Alimentos y bebidas,SuperChangomas,Pure de papas Knorr 125 g,2979,3099.5,96.11227617357639
+19,Alimentos y bebidas,SuperChangomas,Manteca La Serenisima 200 g,4819,5010,96.187624750499
+41,Limpieza,SuperChangomas,Papel higienico Higienol Max Aloe 4 x 40 m,7389,7679.995,96.21100013736988
+38,Limpieza,SuperChangomas,Jabon liquido para ropa Ala 800 cm3,3879,4029,96.27699180938198
+7,Alimentos y bebidas,SuperChangomas,"Coca-Cola 2,25 L",5659,5869.5,96.41366385552432
+47,Cuidado personal,SuperChangomas,Desodorante Axe Marine aerosol 150 ml,4729,4904.495,96.42175188271167
+28,Alimentos y bebidas,SuperChangomas,Jugo Cepita naranja 1 L,3219,3337.5,96.4494382022472
+40,Limpieza,SuperChangomas,Desinfectante aerosol Lysoform Original 360 cm3,4889,5067.495,96.47764822658928
+33,Alimentos y bebidas,SuperChangomas,Tomate perita Arcor 400 g,1529,1580.5,96.74153748813666
+48,Cuidado personal,SuperChangomas,Cepillo dental Colgate Super Flex x2,3759,3884.5,96.76921096666237
+27,Alimentos y bebidas,SuperChangomas,Polenta Presto Pronta 490 g,1699,1750,97.08571428571429
+10,Alimentos y bebidas,SuperChangomas,Pure de tomate La Campagnola 530 g,1219,1252.5,97.3253493013972
+30,Alimentos y bebidas,SuperChangomas,Agua saborizada Levite pomelo 500 ml,1999,2049.5,97.53598438643571
+18,Alimentos y bebidas,SuperChangomas,Mermelada BC ciruela 390 g,3999,4064,98.4005905511811
+24,Alimentos y bebidas,SuperChangomas,Levadura fresca Calsa 50 g,619,627,98.72408293460924
+21,Alimentos y bebidas,SuperChangomas,Crema de leche Las Tres Niñas 200 cm3,2839,2872,98.85097493036211
+35,Alimentos y bebidas,SuperChangomas,Leche chocolatada Cindor 1 L,7785,7875,98.85714285714286
+22,Alimentos y bebidas,SuperChangomas,Yogur Ser vainilla 190 g,2840,2865,99.12739965095986
+12,Alimentos y bebidas,SuperChangomas,Avena tradicional Morixe 400 g,2199,2199.5,99.97726756080928
+8,Alimentos y bebidas,SuperChangomas,Mayonesa Natura 500 g,3039,3039,100
+9,Alimentos y bebidas,SuperChangomas,Salchichas Paladini 225 g,3429,3429,100
+13,Alimentos y bebidas,SuperChangomas,Sal fina Celusal 500 g,1819,1819,100
+20,Alimentos y bebidas,SuperChangomas,Dulce de leche La Serenisima 400 g,4019,4019,100
+31,Alimentos y bebidas,SuperChangomas,Alimento en polvo a base de cacao Nesquik 800 g,13259,13259,100
+46,Cuidado personal,SuperChangomas,Jabon de tocador Dove Original 90 g,2629,2629,100
+2,Alimentos y bebidas,SuperChangomas,Leche La Serenisima entera 3% 1 L,2919,2915,100.13722126929675
+37,Limpieza,SuperChangomas,Detergente Magistral 500 ml,4579,4559,100.43869269576662
+11,Alimentos y bebidas,SuperChangomas,Atun al natural La Campagnola 170 g,6029,5994.5,100.57552756693636
+50,Cuidado personal,SuperChangomas,Algodon comun Estrella 75 g,1449,1436.495,100.87052165165909
+5,Alimentos y bebidas,SuperChangomas,Harina Favorita 000 1 kg,1249,1237,100.97008892481811
+29,Alimentos y bebidas,SuperChangomas,Agua mineral Villavicencio sin gas 2 L,3199,3120,102.53205128205127
+15,Alimentos y bebidas,SuperChangomas,Galletitas Chocolinas 250 g,2729,2659,102.63256863482513
+34,Alimentos y bebidas,SuperChangomas,Pate Swift 85 g,1329,1294.5,102.66512166859792
+36,Limpieza,SuperChangomas,Lavandina Ayudin 1 L,1319,1284.5,102.6858699883223
+4,Alimentos y bebidas,SuperChangomas,"Aceite Cañuelas girasol 1,5 L",6709,6529.5,102.74906194961329
+1,Alimentos y bebidas,SuperChangomas,Yerba Amanda tradicional 500 g,2709,2575,105.20388349514562
+14,Alimentos y bebidas,SuperChangomas,Cafe instantaneo Dolca Original 170 g,14309,13145,108.8550779764169
+14,Alimentos y bebidas,Supermercados DIA,Cafe instantaneo Dolca Original 170 g,10864,13145,82.64739444655763
+46,Cuidado personal,Supermercados DIA,Jabon de tocador Dove Original 90 g,2213,2629,84.17649296310384
+48,Cuidado personal,Supermercados DIA,Cepillo dental Colgate Super Flex x2,3400,3884.5,87.527352297593
+33,Alimentos y bebidas,Supermercados DIA,Tomate perita Arcor 400 g,1439,1580.5,91.04713698196774
+27,Alimentos y bebidas,Supermercados DIA,Polenta Presto Pronta 490 g,1599,1750,91.37142857142857
+5,Alimentos y bebidas,Supermercados DIA,Harina Favorita 000 1 kg,1152,1237,93.12853678253839
+15,Alimentos y bebidas,Supermercados DIA,Galletitas Chocolinas 250 g,2539,2659,95.48702519744265
+37,Limpieza,Supermercados DIA,Detergente Magistral 500 ml,4409,4559,96.70980478175039
+11,Alimentos y bebidas,Supermercados DIA,Atun al natural La Campagnola 170 g,5809,5994.5,96.9054967053132
+20,Alimentos y bebidas,Supermercados DIA,Dulce de leche La Serenisima 400 g,3895,4019,96.91465538691216
+25,Alimentos y bebidas,Supermercados DIA,Hamburguesas Paty clasicas x4 320 g,8890,9168,96.96771378708551
+4,Alimentos y bebidas,Supermercados DIA,"Aceite Cañuelas girasol 1,5 L",6333,6529.5,96.99058120836204
+2,Alimentos y bebidas,Supermercados DIA,Leche La Serenisima entera 3% 1 L,2828,2915,97.01543739279587
+10,Alimentos y bebidas,Supermercados DIA,Pure de tomate La Campagnola 530 g,1218,1252.5,97.24550898203593
+13,Alimentos y bebidas,Supermercados DIA,Sal fina Celusal 500 g,1785,1819,98.13084112149532
+21,Alimentos y bebidas,Supermercados DIA,Crema de leche Las Tres Niñas 200 cm3,2820,2872,98.18941504178274
+35,Alimentos y bebidas,Supermercados DIA,Leche chocolatada Cindor 1 L,7785,7875,98.85714285714286
+34,Alimentos y bebidas,Supermercados DIA,Pate Swift 85 g,1280,1294.5,98.8798764001545
+22,Alimentos y bebidas,Supermercados DIA,Yogur Ser vainilla 190 g,2840,2865,99.12739965095986
+36,Limpieza,Supermercados DIA,Lavandina Ayudin 1 L,1279,1284.5,99.57181782794862
+40,Limpieza,Supermercados DIA,Desinfectante aerosol Lysoform Original 360 cm3,5050,5067.495,99.65476038950212
+24,Alimentos y bebidas,Supermercados DIA,Levadura fresca Calsa 50 g,625,627,99.68102073365232
+9,Alimentos y bebidas,Supermercados DIA,Salchichas Paladini 225 g,3420,3429,99.73753280839895
+38,Limpieza,Supermercados DIA,Jabon liquido para ropa Ala 800 cm3,4020,4029,99.77661950856292
+43,Cuidado personal,Supermercados DIA,Shampoo Sedal Ceramidas Hidratante 340 cm3,5855,5862,99.8805868304333
+17,Alimentos y bebidas,Supermercados DIA,Sopa crema de zapallo Knorr 70 g,2744,2744.5,99.9817817453088
+26,Alimentos y bebidas,Supermercados DIA,Pure de papas Knorr 125 g,3099,3099.5,99.98386836586546
+49,Cuidado personal,Supermercados DIA,Toalla higienica Siempre Libre con alas x16,3882,3882.495,99.98725046651703
+19,Alimentos y bebidas,Supermercados DIA,Manteca La Serenisima 200 g,5010,5010,100
+32,Alimentos y bebidas,Supermercados DIA,Caldo Knorr verdura x12,2990,2990,100
+39,Limpieza,Supermercados DIA,Limpiador Ayudin lavanda 900 ml,3000,2999.5,100.01666944490748
+23,Alimentos y bebidas,Supermercados DIA,Tapa pascualina criolla La Salteña x2 400 g,2800,2799.5,100.01786033220216
+12,Alimentos y bebidas,Supermercados DIA,Avena tradicional Morixe 400 g,2200,2199.5,100.02273243919073
+8,Alimentos y bebidas,Supermercados DIA,Mayonesa Natura 500 g,3040,3039,100.03290556103981
+3,Alimentos y bebidas,Supermercados DIA,Fideos Lucchetti tallarin 500 g,1750,1749,100.05717552887363
+44,Cuidado personal,Supermercados DIA,Acondicionador Plusbelle 970 cm3,6289,6284,100.07956715467854
+28,Alimentos y bebidas,Supermercados DIA,Jugo Cepita naranja 1 L,3350,3337.5,100.374531835206
+42,Limpieza,Supermercados DIA,Aromatizante Poett lavanda 360 ml,4190,4172.5,100.41941282204914
+7,Alimentos y bebidas,Supermercados DIA,"Coca-Cola 2,25 L",5900,5869.5,100.51963540335633
+47,Cuidado personal,Supermercados DIA,Desodorante Axe Marine aerosol 150 ml,4930,4904.495,100.52003315326044
+6,Alimentos y bebidas,Supermercados DIA,Arroz Ala largo fino 1 kg,1950,1936.25,100.71013557133635
+1,Alimentos y bebidas,Supermercados DIA,Yerba Amanda tradicional 500 g,2600,2575,100.97087378640776
+16,Alimentos y bebidas,Supermercados DIA,Te La Virginia 25 saquitos,1050,1029.5,101.99125789218067
+45,Cuidado personal,Supermercados DIA,Dentifrico Colgate Triple Accion 90 g,4150,4064.5,102.10357977611022
+18,Alimentos y bebidas,Supermercados DIA,Mermelada BC ciruela 390 g,4160,4064,102.36220472440945
+29,Alimentos y bebidas,Supermercados DIA,Agua mineral Villavicencio sin gas 2 L,3200,3120,102.56410256410255
+50,Cuidado personal,Supermercados DIA,Algodon comun Estrella 75 g,1480,1436.495,103.02855213558001
+41,Limpieza,Supermercados DIA,Papel higienico Higienol Max Aloe 4 x 40 m,7975,7679.995,103.84121343829
+31,Alimentos y bebidas,Supermercados DIA,Alimento en polvo a base de cacao Nesquik 800 g,13810,13259,104.15566784825401
+30,Alimentos y bebidas,Supermercados DIA,Agua saborizada Levite pomelo 500 ml,2200,2049.5,107.34325445230543
+14,Alimentos y bebidas,Vea,Cafe instantaneo Dolca Original 170 g,9699,13145,73.78470901483453
+5,Alimentos y bebidas,Vea,Harina Favorita 000 1 kg,999,1237,80.75990299110751
+38,Limpieza,Vea,Jabon liquido para ropa Ala 800 cm3,3290,4029,81.65797964755522
+41,Limpieza,Vea,Papel higienico Higienol Max Aloe 4 x 40 m,6390,7679.995,83.20317916873644
+1,Alimentos y bebidas,Vea,Yerba Amanda tradicional 500 g,2190,2575,85.04854368932038
+44,Cuidado personal,Vea,Acondicionador Plusbelle 970 cm3,5690,6284,90.54742202418842
+3,Alimentos y bebidas,Vea,Fideos Lucchetti tallarin 500 g,1590,1749,90.9090909090909
+27,Alimentos y bebidas,Vea,Polenta Presto Pronta 490 g,1599,1750,91.37142857142857
+6,Alimentos y bebidas,Vea,Arroz Ala largo fino 1 kg,1790,1936.25,92.44673983214977
+10,Alimentos y bebidas,Vea,Pure de tomate La Campagnola 530 g,1190,1252.5,95.00998003992017
+28,Alimentos y bebidas,Vea,Jugo Cepita naranja 1 L,3190,3337.5,95.58052434456928
+47,Cuidado personal,Vea,Desodorante Axe Marine aerosol 150 ml,4690,4904.495,95.62656297947088
+45,Cuidado personal,Vea,Dentifrico Colgate Triple Accion 90 g,3890,4064.5,95.70672899495632
+31,Alimentos y bebidas,Vea,Alimento en polvo a base de cacao Nesquik 800 g,12690,13259,95.70857530733842
+2,Alimentos y bebidas,Vea,Leche La Serenisima entera 3% 1 L,2790,2915,95.71183533447685
+4,Alimentos y bebidas,Vea,"Aceite Cañuelas girasol 1,5 L",6290,6529.5,96.33203154912322
+50,Cuidado personal,Vea,Algodon comun Estrella 75 g,1390,1436.495,96.76330234355149
+21,Alimentos y bebidas,Vea,Crema de leche Las Tres Niñas 200 cm3,2790,2872,97.14484679665738
+15,Alimentos y bebidas,Vea,Galletitas Chocolinas 250 g,2590,2659,97.40503948852952
+18,Alimentos y bebidas,Vea,Mermelada BC ciruela 390 g,3990,4064,98.17913385826772
+11,Alimentos y bebidas,Vea,Atun al natural La Campagnola 170 g,5890,5994.5,98.25673534072901
+8,Alimentos y bebidas,Vea,Mayonesa Natura 500 g,2990,3039,98.38762750904903
+40,Limpieza,Vea,Desinfectante aerosol Lysoform Original 360 cm3,4990,5067.495,98.47074343437932
+37,Limpieza,Vea,Detergente Magistral 500 ml,4490,4559,98.48651019960518
+46,Cuidado personal,Vea,Jabon de tocador Dove Original 90 g,2590,2629,98.51654621529099
+7,Alimentos y bebidas,Vea,"Coca-Cola 2,25 L",5790,5869.5,98.64554050600563
+43,Cuidado personal,Vea,Shampoo Sedal Ceramidas Hidratante 340 cm3,5790,5862,98.77175025588537
+35,Alimentos y bebidas,Vea,Leche chocolatada Cindor 1 L,7790,7875,98.92063492063492
+34,Alimentos y bebidas,Vea,Pate Swift 85 g,1290,1294.5,99.65237543453071
+23,Alimentos y bebidas,Vea,Tapa pascualina criolla La Salteña x2 400 g,2790,2799.5,99.66065368815859
+32,Alimentos y bebidas,Vea,Caldo Knorr verdura x12,2990,2990,100
+48,Cuidado personal,Vea,Cepillo dental Colgate Super Flex x2,3890,3884.5,100.14158836401081
+25,Alimentos y bebidas,Vea,Hamburguesas Paty clasicas x4 320 g,9190,9168,100.23996509598602
+36,Limpieza,Vea,Lavandina Ayudin 1 L,1290,1284.5,100.42818217205138
+22,Alimentos y bebidas,Vea,Yogur Ser vainilla 190 g,2890,2865,100.87260034904013
+9,Alimentos y bebidas,Vea,Salchichas Paladini 225 g,3471,3429,101.22484689413824
+29,Alimentos y bebidas,Vea,Agua mineral Villavicencio sin gas 2 L,3190,3120,102.24358974358974
+49,Cuidado personal,Vea,Toalla higienica Siempre Libre con alas x16,3990,3882.495,102.76896686280344
+42,Limpieza,Vea,Aromatizante Poett lavanda 360 ml,4290,4172.5,102.81605751947274
+26,Alimentos y bebidas,Vea,Pure de papas Knorr 125 g,3200,3099.5,103.24245846104209
+17,Alimentos y bebidas,Vea,Sopa crema de zapallo Knorr 70 g,2844.5,2744.5,103.6436509382401
+24,Alimentos y bebidas,Vea,Levadura fresca Calsa 50 g,650,627,103.6682615629984
+13,Alimentos y bebidas,Vea,Sal fina Celusal 500 g,1890,1819,103.9032435404068
+20,Alimentos y bebidas,Vea,Dulce de leche La Serenisima 400 g,4190,4019,104.25478974869371
+12,Alimentos y bebidas,Vea,Avena tradicional Morixe 400 g,2300,2199.5,104.56922027733575
+39,Limpieza,Vea,Limpiador Ayudin lavanda 900 ml,3190,2999.5,106.35105850975162
+30,Alimentos y bebidas,Vea,Agua saborizada Levite pomelo 500 ml,2190,2049.5,106.85533056843133
+33,Alimentos y bebidas,Vea,Tomate perita Arcor 400 g,1690,1580.5,106.92818728250553
+19,Alimentos y bebidas,Vea,Manteca La Serenisima 200 g,5390,5010,107.58483033932136
+16,Alimentos y bebidas,Vea,Te La Virginia 25 saquitos,1190,1029.5,115.59009227780477

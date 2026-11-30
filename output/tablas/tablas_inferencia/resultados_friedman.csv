@@ -1,0 +1,2 @@
+test,productos,cadenas,chi_cuadrado,grados_libertad,p_valor,kendall_w,alpha,rechaza_H0
+Friedman,50,14,284.68359621451106,13,3.826833564312178e-53,0.4379747634069401,0.05,TRUE

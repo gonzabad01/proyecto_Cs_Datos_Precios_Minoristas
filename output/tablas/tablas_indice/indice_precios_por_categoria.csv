@@ -1,0 +1,43 @@
+comercio_bandera_nombre,categoria,productos,indice_categoria,indice_precios_relativos,cadena_grafico
+COTO CICSA,Alimentos y bebidas,35,101.24085582006165,101.47089634728678,COTO CICSA
+COTO CICSA,Cuidado personal,8,100.91356949410068,101.47089634728678,COTO CICSA
+COTO CICSA,Limpieza,7,103.27699059580847,101.47089634728678,COTO CICSA
+Changomas,Alimentos y bebidas,35,98.781681071003,98.74644123100153,Changomas
+Changomas,Cuidado personal,8,97.45820034022894,98.74644123100153,Changomas
+Changomas,Limpieza,7,100.0609086533837,98.74644123100153,Changomas
+Cooperativa Obrera Limitada de Consumo y Vivienda,Alimentos y bebidas,35,99.834125374919,101.36356269220207,Coop. Obrera
+Cooperativa Obrera Limitada de Consumo y Vivienda,Cuidado personal,8,102.32775501578642,101.36356269220207,Coop. Obrera
+Cooperativa Obrera Limitada de Consumo y Vivienda,Limpieza,7,108.19250189038029,101.36356269220207,Coop. Obrera
+Disco,Alimentos y bebidas,35,104.72490522853657,104.46050423333483,Disco
+Disco,Cuidado personal,8,103.97854171671996,104.46050423333483,Disco
+Disco,Limpieza,7,103.6950765028474,104.46050423333483,Disco
+Express,Alimentos y bebidas,35,101.87988937233419,101.96869010049728,Express
+Express,Cuidado personal,8,102.2512269054581,101.96869010049728,Express
+Express,Limpieza,7,102.09050721072501,101.96869010049728,Express
+HiperChangomas,Alimentos y bebidas,35,99.36090415109511,99.31699982744261,HiperChangomas
+HiperChangomas,Cuidado personal,8,99.13170084109461,99.31699982744261,HiperChangomas
+HiperChangomas,Limpieza,7,99.30949506913328,99.31699982744261,HiperChangomas
+Hipermercado Carrefour,Alimentos y bebidas,35,98.82039708968036,99.04240612231273,Hipermercado Carrefour
+Hipermercado Carrefour,Cuidado personal,8,99.24564537144704,99.04240612231273,Hipermercado Carrefour
+Hipermercado Carrefour,Limpieza,7,99.92557622705293,99.04240612231273,Hipermercado Carrefour
+Jumbo,Alimentos y bebidas,35,104.96679360260269,104.5904952786018,Jumbo
+Jumbo,Cuidado personal,8,104.42493895401756,104.5904952786018,Jumbo
+Jumbo,Limpieza,7,102.9152979170014,104.5904952786018,Jumbo
+La Anonima,Alimentos y bebidas,35,106.40732730379042,105.74208508190902,La Anonima
+La Anonima,Cuidado personal,8,102.00179711718488,105.74208508190902,La Anonima
+La Anonima,Limpieza,7,106.78343402726217,105.74208508190902,La Anonima
+Market,Alimentos y bebidas,35,98.53166928292809,98.57188311709118,Market
+Market,Cuidado personal,8,97.81023701522693,98.57188311709118,Market
+Market,Limpieza,7,99.65270892006659,98.57188311709118,Market
+Maxi,Alimentos y bebidas,35,85.8035668956478,85.0987434562398,Maxi
+Maxi,Cuidado personal,8,82.55093150261658,85.0987434562398,Maxi
+Maxi,Limpieza,7,84.5471991661858,85.0987434562398,Maxi
+SuperChangomas,Alimentos y bebidas,35,98.21666866145588,97.91754551525631,SuperChangomas
+SuperChangomas,Cuidado personal,8,96.86396017485356,97.91754551525631,SuperChangomas
+SuperChangomas,Limpieza,7,97.63523970034404,97.91754551525631,SuperChangomas
+Supermercados DIA,Alimentos y bebidas,35,98.46267164945576,98.42493612418451,Supermercados DIA
+Supermercados DIA,Cuidado personal,8,96.92138625532904,98.42493612418451,Supermercados DIA
+Supermercados DIA,Limpieza,7,99.98005495656224,98.42493612418451,Supermercados DIA
+Vea,Alimentos y bebidas,35,98.07884115002253,97.58585451923156,Vea
+Vea,Cuidado personal,8,97.29505617900526,97.58585451923156,Vea
+Vea,Limpieza,7,95.4829526413777,97.58585451923156,Vea

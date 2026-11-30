@@ -1,0 +1,8 @@
+variable,faltantes,total_registros,porcentaje_faltante,porcentaje_completo
+productos_marca,111836,5375964,2.0803,97.9197
+productos_cantidad_presentacion,1209,5375964,0.0225,99.9775
+productos_descripcion,0,5375964,0,100
+productos_precio_lista,0,5375964,0,100
+productos_unidad_medida_referencia,0,5375964,0,100
+comercio_bandera_nombre,0,5375964,0,100
+sucursales_localidad,0,5375964,0,100
